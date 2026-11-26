@@ -1,0 +1,321 @@
+order_id,order_date,customer_name,customer_phone,city,zone,product_name,category,quantity,unit_price,discount_pct,payment_mode,delivery_date
+1001,2026-09-02,Sandeep Reddy,9378530427,Ahmedabad,West,Smartwatch,electronics,4,7492.32,20,net banking,2026-09-07
+1003,2026-08-08,Meera Verma,9978043858,Patna,East,Assorted Dry Fruits 1kg,grocery,5,1235.21,,,2026-08-14
+1008,2026-07-20,  Divya Banerjee ,8470677805,Chandigarh, North,Bluetooth Speaker, Electronics,,2983.04,10,Net Banking,2026-07-27
+1010,2026-09-28,Shreya Chopra,8928452225,Lucknow,NORTH ,Cold Pressed Oil 1L,Grocery,3,450.42,12,UPI,2026-10-08
+1011,2026-09-06,Neha Reddy,9384573604,Delhi,North,Cold Pressed Oil 1L,grocery,12,499.7,0,Cash,2026-09-11
+1012,2026-07-07,vikram bose,6578037041,Mumbai,west,Smartwatch,electronics,1,7429.27,0,Card,
+1014,2026-07-14,  Kavita Iyer ,6425215620,Patna,east,Air Fryer, Electronics,3,5168.11,5,Net Banking ,2026-07-17
+1018,2026-07-06,MANOJ PILLAI,6804057444,Bengaluru,south,Non-stick Cookware Set,Home Essentials,10,2693.15,0,net banking,
+1023,2026-09-25,  Swati Nair ,7794744578,Kolkata,EAST,Bluetooth Speaker,electronics,3,3275.68,12,Net Banking,2026-09-30
+1024,2026-08-15,Karan Rao,7916598929,Ahmedabad, West,Vacuum Cleaner, HOME ESSENTIALS,1,6473.22,12,upi,2026-08-18
+1025,2026-08-31,SANDEEP RAO,8895659224,Bengaluru,south,Water Purifier,Home Essentials,10,8612.68,12,Cash,2026-09-03
+1026,2026-08-10,ROHIT RAO,7496770441,Kolkata,East ,Assorted Dry Fruits 1kg,GROCERY ,8,1159.18,5,UPI ,2026-08-18
+1027,2026-08-14,Ritu Joshi,6115789627,Chandigarh,North,Cold Pressed Oil 1L,grocery,2,503.64,0,CARD,2026-08-20
+1031,2026-09-19,gurpreet mehta,6310046993,Lucknow, North,Water Purifier, HOME ESSENTIALS,2,8404.36,12,upi,2026-09-29
+1033,2026-07-08,PRIYA PATEL,7864642894,Lucknow, North,Smartwatch, Electronics,2,7789.99,10,Card,2026-07-17
+1034,2026-08-06,Vikram Yadav,6621048103,Jaipur, North,LED Smart TV 43in, Electronics,1,,0,Cash,2026-08-09
+1036,2026-08-07,Gurpreet Bose,9680112327,Chandigarh,North,Electric Trimmer,Personal Care,6,1460.46,15,Cash,2026-08-11
+1038,2026-07-30,Nisha Banerjee,6016601806,Guwahati,East ,Bluetooth Speaker,Electronics,2,3009.18,12,UPI,2026-08-08
+1041,2026-08-06,RAHUL CHOPRA,8445277907,Guwahati,East,Smartwatch, Electronics,2,7669.99,20,UPI,
+1043,2026-07-05,karan mishra,8009492389,Bengaluru,SOUTH,Air Fryer, Electronics,4,5857.88,10,Net Banking,2026-07-08
+1044,2026-08-13,Sanjay Gupta,7205197552,Chennai,south,Assorted Dry Fruits 1kg,Grocery,1,1114.01,10,Card,
+1048,2026-09-25,Aarav Rao,6624366745,Lucknow,North,LED Smart TV 43in, Electronics,3,27105.53,10,Card,2026-09-30
+1049,2026-08-09,SWATI VERMA,9014019030,Jaipur,north,LED Smart TV 43in,ELECTRONICS ,3,27168.57,0,Card,
+1050,2026-08-28,arjun kumar,9941683708,Ahmedabad,west,Non-stick Cookware Set, HOME ESSENTIALS,2,2940.59,5,Card,2026-09-07
+1051,2026-08-25,  Rohit Reddy ,6694266981,Chandigarh, North,Electric Trimmer,personal care,2,1497.6,12,Cash,2026-08-28
+1052,2026-07-16,Anjali Rao,8350232821,Guwahati,East ,Electric Trimmer,PERSONAL CARE,5,1339.93,0,,2026-07-20
+1055,2026-09-05,Manoj Khan,8969055121,Chennai,South,Non-stick Cookware Set,Home Essentials,1,2695.69,0,Card,2026-09-10
+1057,2026-07-18,  Amit Iyer ,6455579035,Kolkata,east,Non-stick Cookware Set, HOME ESSENTIALS,12,2762.54,0,Net Banking ,2026-07-22
+1062,2026-07-21,Rahul Kumar,7791123521,Guwahati,EAST,Bedsheet Set, HOME ESSENTIALS,5,1801.62,15,net banking,2026-07-29
+1063,2026-08-15,DEEPAK MISHRA,9591943840,Kochi, South ,LED Smart TV 43in,ELECTRONICS ,1,28321.11,5,Card ,2026-08-16
+1067,2026-09-26,Nisha Nair,8398217435,Chandigarh,North,Non-stick Cookware Set,Home Essentials,10,2816.25,5,Card,2026-10-02
+1068,2026-07-16,  Arjun Mishra ,6681795532,Kolkata,East,Bedsheet Set,home essentials,4,1755.55,15,UPI,2026-07-18
+1070,2026-08-23,  Lakshmi Banerjee ,6628543751,Bengaluru, South ,Bluetooth Speaker,electronics,2,3074.24,5,Cash,2026-08-31
+1071,2026-07-21,Arjun Joshi,7185257369,Kolkata,East,Electric Trimmer,Personal Care,2,1535.51,0,,2026-07-23
+1075,2026-09-16,Deepak Gupta,6531130571,Kolkata,east,Bluetooth Speaker,electronics,1,3315.3,0,Net Banking,2026-09-19
+1077,2026-08-08,Imran Patel,9934274951,Pune, West,Bedsheet Set,Home Essentials,5,2010.48,0,UPI,2026-08-12
+1079,2026-08-22,Meera Kumar,8419303995,Kolkata,East,Electric Trimmer,personal care,10,1382.24,12,Cash,2026-09-01
+1080,2026-07-22,Karan Rao,6573657003,Kolkata,East,Basmati Rice 5kg,Grocery,6,575.93,20,Cash,2026-07-28
+1081,2026-07-07,IMRAN PILLAI,8481003840,Lucknow, North,Water Purifier,Home Essentials,1,8670.57,0,Cash,
+1082,2026-08-15,  Ritu Singh ,"",Ahmedabad, West,Skincare Gift Pack,personal care,6,2162.38,5,Cash,2026-08-18
+1083,2026-09-14,POOJA JOSHI,7373528667,Patna,east,Air Fryer,electronics,1,5446.58,0,Cash,2026-09-24
+1088,2026-08-10,NEHA BANERJEE,6141033352,Kolkata,East ,Air Fryer,electronics,1,5551.45,12,UPI,2026-08-13
+1089,2026-07-05,Ravi Rao,7311742604,Lucknow,North,Electric Trimmer,Personal Care,2,1527.78,15,UPI,2026-07-09
+1090,2026-07-30,IMRAN DAS,"",Mumbai,west,Non-stick Cookware Set,home essentials,3,2583.63,0,UPI,2026-08-09
+1091,2026-09-13,ravi yadav,9235514386,Jaipur,north,Non-stick Cookware Set,home essentials,8,2759.94,12,Net Banking,2026-09-19
+1092,2026-07-10,Swati Yadav,6421631111,Jaipur,NORTH ,Assorted Dry Fruits 1kg,GROCERY ,12,1230.07,0,net banking,2026-07-14
+1093,2026-09-01,shreya iyer,6470675548,Delhi,north,LED Smart TV 43in,ELECTRONICS ,1,27281.32,10,cash,2026-09-04
+1094,2026-07-29,  Ravi Khan ,7329430304,Pune,west,Bluetooth Speaker,Electronics,4,3275.66,10,Cash,2026-08-05
+1095,2026-07-27,Amit Chopra,9187558191,Bhubaneswar,EAST,Wireless Earbuds,electronics,1,3837.98,0,UPI,2026-07-30
+1096,2026-09-07,pooja yadav,7837290469,Patna,EAST,Vacuum Cleaner,home essentials,5,6689.72,20,NET BANKING,2026-09-10
+1097,2026-08-28,  Vikram Pillai ,8333420429,Bhubaneswar,East ,Smartwatch,electronics,4,7550.48,20,UPI,2026-08-29
+1100,2026-08-11,Kavita Mishra,9543245155,Guwahati,East ,LED Smart TV 43in, Electronics,3,28507.04,0,Net Banking,2026-08-12
+1101,2026-07-14,Imran Yadav,8247357363,Ahmedabad, West,Assorted Dry Fruits 1kg,GROCERY ,1,1061.36,0,Cash,2026-07-18
+1102,2026-09-05,Sandeep Rao,8935035161,Jaipur,North,Skincare Gift Pack,Personal Care,2,2429.48,20,UPI,2026-09-10
+1106,2026-07-21,Gurpreet Chopra,7145842108,Kochi,south,Water Purifier, HOME ESSENTIALS,,9460.77,0,Card,2026-07-27
+1110,2026-07-29,Suresh Pillai,"",Jaipur,NORTH ,LED Smart TV 43in, Electronics,3,24813.14,0,CARD,
+1111,2026-08-12,Amit Mishra,9759785458,Chandigarh,NORTH ,Smartwatch,electronics,1,7067.79,5,UPI,2026-08-19
+1112,2026-09-18,Aarav Bose,7960111941,Hyderabad,SOUTH,Cold Pressed Oil 1L,GROCERY ,5,453.9,12,card,2026-09-20
+1114,2026-07-15,Aarav Bose,8456078745,Bhubaneswar,East,Cold Pressed Oil 1L,GROCERY ,1,450.44,12,Net Banking,2026-07-17
+1115,2026-08-02,Gurpreet Reddy,"",Ahmedabad,West,Cold Pressed Oil 1L,grocery,5,444.94,20,Net Banking,2026-08-05
+1119,2026-08-02,Suresh Singh,8897756970,Patna,East ,Hair Dryer,personal care,5,1723.81,5,Cash,2026-08-03
+1120,2026-08-30,Sanjay Iyer,6213856070,Chennai,SOUTH,Hair Dryer,Personal Care,2,1812.97,15,UPI,2026-09-01
+1122,2026-09-03,Aarav Joshi,8600130411,Pune, West,Basmati Rice 5kg,grocery,2,,0,Cash,2026-09-07
+1125,2026-09-22,Deepak Khan,6162695835,Bengaluru,SOUTH,Cold Pressed Oil 1L,grocery,10,469.51,20,UPI,
+1127,2026-08-12,RAHUL VERMA,6264495414,Chennai,south,Water Purifier, HOME ESSENTIALS,1,8248.99,5,cash,2026-08-15
+1133,2026-08-18,ravi khan,8805949806,Kochi,SOUTH,LED Smart TV 43in,ELECTRONICS ,1,26780.71,10,Cash,2026-08-26
+1134,2026-07-10,Ravi Banerjee,8841957083,Patna,EAST,Basmati Rice 5kg,GROCERY ,5,665.26,0,Cash,2026-07-15
+1135,2026-09-19,Suresh Gupta,9413776786,Chandigarh,north,Wireless Earbuds, Electronics,1,3935.04,12,cash,2026-09-28
+1136,2026-08-11,Swati Reddy,8875468863,Pune,West,Electric Trimmer,personal care,6,,12,,2026-08-18
+1137,2026-07-09,Kavita Joshi,8040618725,Delhi,NORTH ,Bluetooth Speaker,ELECTRONICS ,1,,15,Card ,2026-07-12
+1138,2026-09-22,sanjay kumar,7214755313,Delhi,north,Electric Trimmer,PERSONAL CARE,6,1407.9,15,UPI,2026-09-27
+1140,2026-07-27,Vikram Rao,7892514732,Pune,west,Wireless Earbuds, Electronics,2,4195.45,15,NET BANKING,2026-07-28
+1141,2026-08-04,arjun iyer,8429174351,Jaipur,North,LED Smart TV 43in, Electronics,2,26937.77,10,cash,2026-08-10
+1144,2026-08-26,MEERA MEHTA,7410920420,Lucknow,NORTH ,Smartwatch, Electronics,2,6891.5,10,UPI,2026-09-05
+1145,2026-09-01,  Shreya Chopra ,6067090727,Kolkata,east,Vacuum Cleaner,home essentials,1,6570.82,0,net banking,2026-09-10
+1146,2026-09-06,Kavita Kumar,"",Delhi,North,Water Purifier,Home Essentials,12,8852.91,20,net banking,2026-09-10
+1148,2026-08-06,Sneha Mishra,9057282074,Mumbai,west,Bluetooth Speaker,ELECTRONICS ,4,3409.31,,cash,2026-08-13
+1149,2026-07-16,Swati Pillai,8026718684,Lucknow,North,Vacuum Cleaner,home essentials,8,6177.95,20,,2026-07-24
+1151,2026-09-30,Amit Rao,6401708219,Patna,East ,Skincare Gift Pack,PERSONAL CARE,1,,0,Card,2026-10-05
+1154,2026-08-17,priya verma,6930654771,Bengaluru,south,Organic Tea 500g,Grocery,1,392.66,15,Card,2026-08-21
+1156,2026-08-14,Deepak Khan,8919536577,Guwahati,East ,Hair Dryer,personal care,2,1604.34,15,Card,2026-08-16
+1157,2026-09-09,NEHA KUMAR,8078222139,Ahmedabad, West,Bedsheet Set,Home Essentials,1,1903.54,,CARD,2026-09-14
+1161,2026-09-19,Sneha Banerjee,,Bhubaneswar,East ,Air Fryer,ELECTRONICS ,4,6009.6,0,CASH,2026-09-22
+1163,2026-08-05,  Ritu Kumar ,9584619573,Chennai, South ,Bluetooth Speaker,electronics,4,3251.24,0,Cash,2026-08-07
+1167,2026-07-20,Suresh Bose,9120463068,Bengaluru,SOUTH,Skincare Gift Pack,personal care,2,2365.3,0,Cash,
+1168,2026-08-16,Divya Mehta,,Bengaluru,SOUTH,Basmati Rice 5kg,GROCERY ,3,586.83,0,Card,2026-08-20
+1170,2026-08-30,Suresh Chopra,6486240207,Delhi,NORTH ,Assorted Dry Fruits 1kg,grocery,,1130.2,0,cash,2026-09-09
+1173,2026-08-16,SANJAY VERMA,,Bhubaneswar,East ,Cold Pressed Oil 1L,grocery,5,497.56,0,UPI,2026-08-21
+1177,2026-07-15,  Pooja Khan ,8062758219,Hyderabad,South,Electric Trimmer,PERSONAL CARE,1,1477.6,0,card,2026-07-24
+1178,2026-09-26,Lakshmi Reddy,6232965339,Jaipur,north,LED Smart TV 43in,Electronics,,25415.14,0,Cash,2026-10-01
+1181,2026-08-03,  Meera Chopra ,8943090326,Kolkata,East,Organic Tea 500g,Grocery,1,360.57,0,CASH,2026-08-04
+1183,2026-08-14,Kavita Reddy,8134540743,Lucknow,NORTH ,Water Purifier,Home Essentials,1,8198.9,5,Card,2026-08-16
+1190,2026-07-05,swati sharma,,Pune,West,Cold Pressed Oil 1L,GROCERY ,12,,0,cash,2026-07-12
+1193,2026-07-30,Lakshmi Bose,6497712147,Mumbai,west,Organic Tea 500g,grocery,3,372.44,10,Card,2026-07-31
+1197,2026-09-07,Meera Gupta,8579158728,Jaipur, North,Vacuum Cleaner,Home Essentials,2,5704.65,20,Net Banking,2026-09-16
+1200,2026-09-16,Swati Das,8506104851,Mumbai,WEST ,Basmati Rice 5kg,grocery,2,625.72,0,Cash,2026-09-18
+1205,2026-08-27,LAKSHMI PATEL,8521111687,Kolkata,East ,Wireless Earbuds,Electronics,1,4160.16,0,Card,
+1208,2026-09-15,Rohit Banerjee,7164891984,Bengaluru, South ,Organic Tea 500g,grocery,2,399.77,12,UPI,2026-09-20
+1209,2026-07-29,  Rohit Reddy ,9388775266,Chennai,South,LED Smart TV 43in,electronics,1,26377.75,5,CASH,2026-08-08
+1211,2026-07-11,Farah Verma,7351776874,Chennai, South ,Water Purifier,home essentials,1,9413.35,10,Cash,2026-07-14
+1213,2026-09-30,Vikram Reddy,7954007721,Guwahati,east,Non-stick Cookware Set,home essentials,1,2656.06,12,UPI,2026-10-02
+1214,2026-09-08,Rahul Reddy,6566248633,Jaipur, North,Assorted Dry Fruits 1kg,GROCERY ,1,1213.99,,UPI,2026-09-09
+1216,2026-07-23,Nisha Chopra,6209842640,Kolkata,EAST,Non-stick Cookware Set,home essentials,3,2684.71,0,Net Banking,2026-08-01
+1218,2026-08-30,Imran Verma,6866941553,Chandigarh, North,Cold Pressed Oil 1L,Grocery,10,471.4,5,Net Banking,2026-09-06
+1223,2026-08-10,Amit Mehta,7285395989,Kochi,South,Non-stick Cookware Set,home essentials,1,2972.01,,Card,2026-08-12
+1224,2026-07-12,Sneha Patel,9868338816,Chandigarh,north,Organic Tea 500g,GROCERY ,1,399.84,15,UPI,2026-07-17
+1225,2026-08-17,Amit Nair,7184155486,Chandigarh,north,Cold Pressed Oil 1L,Grocery,2,488.49,0,UPI,2026-08-18
+1228,2026-08-10,Shreya Verma,8023940177,Lucknow,north,Skincare Gift Pack,personal care,1,2397.01,12,UPI,2026-08-17
+1229,2026-07-14,SWATI REDDY,8526309765,Chandigarh,North,Organic Tea 500g,grocery,2,,15,Card,2026-07-15
+1230,2026-08-09,Anjali Yadav,6025490921,Ahmedabad,west,Basmati Rice 5kg,GROCERY ,10,668.88,20,UPI ,2026-08-14
+1231,2026-08-06,RAVI SINGH,9087407407,Pune,west,Bedsheet Set,Home Essentials,6,1956.17,0,NET BANKING,2026-08-08
+1232,2026-07-02,  Gurpreet Iyer ,7250178326,Delhi,NORTH ,LED Smart TV 43in,Electronics,1,25031.0,20,Card,2026-07-12
+1233,2026-08-16,shreya rao,,Patna,East,Skincare Gift Pack,personal care,1,2419.25,5,UPI,2026-08-20
+1235,2026-08-23,Gurpreet Iyer,7591838149,Mumbai, West,Cold Pressed Oil 1L,Grocery,10,465.34,0,Cash,2026-08-26
+1238,2026-07-19,Neha Bose,9046321904,Bengaluru,SOUTH,Non-stick Cookware Set,Home Essentials,1,2969.99,0,Cash,2026-07-27
+1239,2026-07-02,Aarav Iyer,6722459949,Kolkata,East,Hair Dryer,Personal Care,1,1657.71,0,UPI ,2026-07-04
+1240,2026-08-22,Arjun Chopra,7713618422,Chandigarh,north,Skincare Gift Pack,PERSONAL CARE,2,2350.12,12,Card,2026-08-24
+1243,2026-07-08,anjali iyer,9487402084,Patna,east,Organic Tea 500g,grocery,1,396.62,0,Card,2026-07-10
+1244,2026-08-29,Nisha Banerjee,9798216869,Jaipur, North,Bedsheet Set,Home Essentials,1,1749.52,15,,2026-09-01
+1246,2026-07-14,SANJAY CHOPRA,9285568983,Guwahati,East,Smartwatch,ELECTRONICS ,2,6842.19,15,Card,2026-07-20
+1247,2026-09-18,Shreya Verma,9113523187,Kolkata,EAST,Smartwatch,electronics,2,7501.83,20,UPI,2026-09-24
+1248,2026-07-29,amit joshi,6266648463,Jaipur,North,Non-stick Cookware Set,Home Essentials,5,2766.06,0,Cash ,2026-08-03
+1249,2026-09-21,sandeep khan,9705336562,Mumbai,West,Vacuum Cleaner, HOME ESSENTIALS,10,5857.56,12,upi,
+1252,2026-09-07,pooja kumar,6854048509,Bhubaneswar,East ,Bedsheet Set,Home Essentials,1,,20,UPI ,2026-09-10
+1255,2026-08-17,ritu rao,8161676505,Mumbai, West,Bedsheet Set,home essentials,3,1952.07,0,Card,2026-08-26
+1256,2026-08-17,MANOJ SINGH,"",Pune,WEST ,Wireless Earbuds,ELECTRONICS ,3,4331.55,10,Card,2026-08-20
+1258,2026-09-15,Shreya Banerjee,9328409342,Pune,WEST ,LED Smart TV 43in,ELECTRONICS ,4,25260.5,0,Net Banking,2026-09-17
+1259,2026-08-21,  Gurpreet Verma ,7969666364,Pune, West,Assorted Dry Fruits 1kg,grocery,6,1091.07,20,Net Banking,2026-08-26
+1260,2026-08-29,Sanjay Singh,7322438231,Guwahati,east,Cold Pressed Oil 1L,grocery,2,454.94,12,Cash,2026-09-02
+1262,2026-09-27,Amit Joshi,9066132496,Kochi,SOUTH,LED Smart TV 43in, Electronics,2,25515.46,0,Cash,2026-10-04
+1264,2026-09-09,  Tanvi Joshi ,6735316175,Mumbai,west,Assorted Dry Fruits 1kg,Grocery,4,1222.99,0,upi,2026-09-15
+1265,2026-08-23,Neha Nair,6788203962,Ahmedabad, West,Hair Dryer,Personal Care,2,1693.86,12,card,2026-08-28
+1266,2026-09-29,Kavita Patel,,Bhubaneswar,east,Bedsheet Set,home essentials,2,1980.37,5,upi,2026-10-06
+1267,2026-08-28,Imran Singh,7650264915,Chandigarh,north,Smartwatch,Electronics,3,7122.19,0,card,2026-09-04
+1269,2026-09-09,  Ritu Verma ,7203514219,Kolkata,East ,Organic Tea 500g,Grocery,4,401.71,20,Net Banking,2026-09-10
+1270,2026-08-04,  Swati Joshi ,8622145015,Patna,East,Wireless Earbuds, Electronics,,3870.57,0,Card,2026-08-06
+1272,2026-09-10,KAVITA PILLAI,9853716404,Kolkata,East,Water Purifier, HOME ESSENTIALS,2,9254.73,12,Card,2026-09-16
+1273,2026-08-02,Tanvi Yadav,"",Kolkata,EAST,Air Fryer,Electronics,2,5281.65,10,Net Banking,
+1276,2026-07-13,  Arjun Reddy ,6470876137,Hyderabad,south,Water Purifier,home essentials,2,8809.18,0,cash,2026-07-23
+1279,2026-07-11,  Lakshmi Banerjee ,7050760596,Mumbai, West,Non-stick Cookware Set,home essentials,10,2824.63,12,net banking,2026-07-19
+1280,2026-07-30,Sandeep Singh,9533879522,Kolkata,East ,Bluetooth Speaker,electronics,2,3347.92,20,UPI,2026-08-03
+1281,2026-08-14,  Sandeep Iyer ,8757147441,Bengaluru,SOUTH,Smartwatch,Electronics,3,7826.17,20,Net Banking,2026-08-16
+1284,2026-08-31,Aarav Patel,9437856369,Bhubaneswar,EAST,Skincare Gift Pack,PERSONAL CARE,1,2377.17,15,Net Banking,2026-09-04
+1285,2026-07-01,Sanjay Mishra,7564598430,Delhi, North,Hair Dryer,personal care,5,1779.62,20,Card,2026-07-09
+1286,2026-09-13,Rohit Joshi,"",Delhi,NORTH ,LED Smart TV 43in,ELECTRONICS ,2,26439.59,0,,2026-09-16
+1288,2026-08-07,Rahul Iyer,8016886616,Lucknow,North,Wireless Earbuds,Electronics,1,4048.21,,Net Banking,2026-08-09
+1289,2026-09-20,amit rao,8463495400,Bengaluru,south,Wireless Earbuds,ELECTRONICS ,2,4210.33,0,UPI,2026-09-27
+1291,2026-08-25,Karan Nair,6068575915,Jaipur,NORTH ,Cold Pressed Oil 1L,Grocery,2,456.96,20,,2026-08-29
+1292,2026-09-24,Ravi Joshi,8143542216,Hyderabad, South ,Vacuum Cleaner,home essentials,3,6565.23,12,card,
+1293,2026-08-24,Neha Singh,9980309001,Kochi,south,Smartwatch,Electronics,4,7209.23,0,cash,2026-08-26
+1294,2026-09-26,Anjali Sharma,9491143243,Hyderabad,south,Wireless Earbuds,electronics,1,3777.76,,UPI,2026-10-01
+1295,2026-09-24,Gurpreet Chopra,8401901879,Chennai,south,Vacuum Cleaner,Home Essentials,1,6663.6,,UPI,2026-09-29
+1298,2026-08-10,Suresh Verma,7061766752,Patna,East ,Cold Pressed Oil 1L,grocery,4,449.8,15,Cash,2026-08-13
+1299,2026-09-14,kavita bose,6835225265,Kolkata,EAST,Wireless Earbuds,electronics,1,4407.41,,Card,2026-09-17
+1300,2026-07-14,Aarav Kumar,"",Jaipur,North,Non-stick Cookware Set,home essentials,12,2737.02,0,UPI,2026-07-18
+1301,2026-09-30,Manoj Iyer,9289499381,Pune,west,Basmati Rice 5kg,grocery,8,657.03,15,Net Banking,2026-10-02
+1302,2026-09-17,suresh rao,8807826955,Ahmedabad,WEST ,Hair Dryer,Personal Care,5,1646.66,0,UPI,2026-09-22
+1303,2026-09-09,Vikram Joshi,6732547012,Patna,East ,Air Fryer,ELECTRONICS ,1,5423.59,0,CASH,2026-09-17
+1307,2026-09-16,  Kavita Das ,8166380991,Bhubaneswar,East ,Non-stick Cookware Set,home essentials,1,2801.78,12,Card,2026-09-18
+1313,2026-09-23,Sanjay Patel,8295415374,Bhubaneswar,east,Wireless Earbuds,electronics,4,4356.94,15,UPI,2026-10-02
+1316,2026-09-27,Arjun Iyer,6657675260,Kolkata,east,Cold Pressed Oil 1L,GROCERY ,2,472.73,5,Cash,
+1317,2026-07-28,Meera Banerjee,7394246466,Bengaluru, South ,Hair Dryer,personal care,5,1596.98,10,NET BANKING,2026-07-31
+1318,2026-07-14,Divya Patel,7474071801,Pune,west,LED Smart TV 43in,electronics,2,26959.69,5,,2026-07-18
+1320,2026-09-23,Lakshmi Banerjee,7149804810,Chennai, South ,Organic Tea 500g,Grocery,1,399.49,0,Net Banking ,2026-09-28
+1322,2026-09-27,Rohit Mishra,8851904316,Lucknow,North,Air Fryer,ELECTRONICS ,4,5309.43,12,,2026-10-02
+1326,2026-07-13,Divya Iyer,7848714577,Patna,East,Cold Pressed Oil 1L,grocery,1,448.13,0,Net Banking,2026-07-14
+1328,2026-09-25,Sandeep Khan,9045414659,Guwahati,east,Assorted Dry Fruits 1kg,GROCERY ,5,1216.48,0,UPI,2026-09-28
+1329,2026-09-02,ANJALI REDDY,8645106476,Patna,East,Cold Pressed Oil 1L,GROCERY ,12,445.56,0,upi,2026-09-05
+1331,2026-08-18,pooja bose,,Guwahati,East ,Cold Pressed Oil 1L,grocery,8,456.66,15,Cash,2026-08-27
+1332,2026-07-06,sanjay kumar,6404309618,Lucknow, North,Air Fryer, Electronics,4,5626.51,5,Card,2026-07-12
+1333,2026-07-22,Sneha Verma,9815478504,Patna,east,Bluetooth Speaker, Electronics,1,3383.45,20,card,2026-07-23
+1339,2026-07-29,Suresh Mishra,8107794476,Mumbai,WEST ,Organic Tea 500g,GROCERY ,5,408.04,0,CARD,2026-08-01
+1340,2026-09-09,shreya banerjee,7589664950,Hyderabad, South ,Water Purifier,Home Essentials,1,8568.1,20,Net Banking,2026-09-16
+1341,2026-08-17,RITU IYER,6309636277,Ahmedabad, West,Air Fryer,ELECTRONICS ,2,5975.71,15,upi,2026-08-21
+1343,2026-09-20,AMIT IYER,8134016405,Chandigarh,NORTH ,Electric Trimmer,Personal Care,4,1362.18,15,upi,2026-09-30
+1345,2026-09-02,Swati Reddy,9431329387,Delhi, North,Organic Tea 500g,grocery,1,,15,UPI ,2026-09-07
+1348,2026-07-07,meera rao,9663160388,Delhi,North,Assorted Dry Fruits 1kg,grocery,12,,0,net banking,2026-07-14
+1349,2026-08-25,Sandeep Kumar,6567090488,Bhubaneswar,east,Wireless Earbuds,Electronics,2,3984.83,10,,2026-08-28
+1350,2026-09-21,Gurpreet Singh,8685075694,Kochi,South,Smartwatch,ELECTRONICS ,,7657.36,20,CARD,2026-09-24
+1353,2026-07-24,  Anjali Mehta ,6201412943,Guwahati,east,Air Fryer,electronics,2,5941.3,10,Card,2026-07-31
+1354,2026-07-07,karan das,6257598852,Lucknow,NORTH ,Hair Dryer,Personal Care,1,1640.54,12,,2026-07-11
+1355,2026-07-09,DIVYA BOSE,7040491805,Patna,East,Bluetooth Speaker,electronics,3,3246.88,10,Card,
+1357,2026-08-22,Amit Khan,8568306866,Jaipur,north,Skincare Gift Pack,Personal Care,8,2440.53,0,,2026-08-29
+1364,2026-09-24,ARJUN NAIR,"",Chennai,south,Wireless Earbuds,ELECTRONICS ,2,3815.92,10,Cash,2026-09-26
+1365,2026-08-19,Sandeep Pillai,9118382772,Ahmedabad,West,Organic Tea 500g,grocery,,385.32,10,UPI,2026-08-24
+1366,2026-07-23,aarav bose,7617958163,Bengaluru,South,LED Smart TV 43in,electronics,1,28609.4,10,Cash,2026-07-24
+1367,2026-09-19,Neha Verma,7228498073,Kolkata,East,Wireless Earbuds,ELECTRONICS ,4,4391.29,15,UPI ,2026-09-22
+1369,2026-09-03,vikram pillai,6029492442,Bhubaneswar,east,Smartwatch,ELECTRONICS ,2,7370.35,5,UPI,2026-09-06
+1372,2026-09-22,NISHA KHAN,6919764654,Hyderabad, South ,Air Fryer, Electronics,1,5510.04,,Cash,2026-09-24
+1373,2026-07-23,shreya sharma,6520070091,Ahmedabad,West,Skincare Gift Pack,Personal Care,6,2252.25,20,Net Banking,2026-07-25
+1374,2026-08-08,Aarav Gupta,8968831691,Chennai, South ,Hair Dryer,Personal Care,4,1829.36,12,Net Banking,2026-08-15
+1378,2026-08-10,Anjali Patel,7494042947,Ahmedabad, West,Assorted Dry Fruits 1kg,Grocery,1,1079.93,0,Cash,2026-08-14
+1383,2026-09-29,Meera Mishra,7226951835,Pune,west,Basmati Rice 5kg,GROCERY ,5,627.08,12,UPI,2026-10-03
+1384,2026-09-29,Swati Patel,8486930052,Kochi, South ,Electric Trimmer,PERSONAL CARE,1,1413.07,5,Net Banking,2026-10-01
+1385,2026-09-19,rahul singh,9540792112,Guwahati,east,Water Purifier,home essentials,1,8288.67,0,Cash,2026-09-24
+1386,2026-09-09,Lakshmi Iyer,9210761770,Patna,east,Bedsheet Set,home essentials,2,1785.88,,Net Banking,2026-09-15
+1387,2026-08-02,Shreya Sharma,9861524187,Delhi,NORTH ,Hair Dryer,PERSONAL CARE,8,1657.37,,Cash,2026-08-07
+1388,2026-07-19,  Swati Patel ,9335588351,Pune, West,Smartwatch, Electronics,3,7184.9,0,UPI,2026-07-22
+1389,2026-08-15,AMIT PILLAI,9059738413,Lucknow,NORTH ,Organic Tea 500g,Grocery,3,408.57,20,,2026-08-18
+1393,2026-08-07,Deepak Patel,8090083034,Jaipur, North,Hair Dryer,Personal Care,3,1760.67,5,Cash ,2026-08-09
+1394,2026-07-01,Farah Rao,9634624018,Kochi,south,Cold Pressed Oil 1L,Grocery,2,502.18,0,Net Banking,
+1395,2026-08-10,Manoj Mishra,8545953634,Kochi,South,Assorted Dry Fruits 1kg,Grocery,,1219.54,12,Net Banking,2026-08-16
+1396,2026-09-09,tanvi rao,6402031153,Bhubaneswar,east,Assorted Dry Fruits 1kg,Grocery,5,1186.04,0,Cash,2026-09-10
+1397,2026-08-10,gurpreet reddy,9262124552,Kochi, South ,Bedsheet Set,Home Essentials,1,1830.25,0,Net Banking,2026-08-16
+1399,2026-08-23,Ritu Joshi,7676638348,Jaipur,NORTH ,Vacuum Cleaner,Home Essentials,5,6178.6,15,UPI,2026-09-02
+1400,2026-07-17,Ritu Joshi,6219702144,Kochi, South ,Smartwatch, Electronics,4,7277.57,15,CARD,2026-07-23
+1401,2026-09-12,Priya Patel,6074769297,Delhi, North,Hair Dryer,Personal Care,3,1738.29,15,UPI,2026-09-22
+1402,2026-08-11,Shreya Das,8164413207,Kochi,South,Basmati Rice 5kg,grocery,,647.78,5,Net Banking,2026-08-14
+1404,2026-09-24,Farah Patel,8504328661,Kochi, South ,Bluetooth Speaker,electronics,4,3299.64,5,Cash,2026-09-28
+1405,2026-08-17,Kavita Singh,9365033892,Bhubaneswar,East,Wireless Earbuds,Electronics,,4377.31,0,Net Banking,2026-08-22
+1407,2026-07-09,Kavita Mehta,9452198033,Patna,East ,Vacuum Cleaner,Home Essentials,3,6139.27,0,Cash,2026-07-15
+1408,2026-08-04,  Manoj Mishra ,9660471393,Patna,East ,Skincare Gift Pack,Personal Care,4,2375.54,0,,2026-08-09
+1409,2026-09-13,  Ravi Gupta ,9628290920,Bengaluru, South ,Basmati Rice 5kg,GROCERY ,,584.1,0,Card,2026-09-16
+1411,2026-09-11,NEHA IYER,8763668312,Chennai,SOUTH,Wireless Earbuds,ELECTRONICS ,2,4350.96,10,,2026-09-12
+1412,2026-07-15,SNEHA MISHRA,6862773264,Lucknow,North,Bedsheet Set,home essentials,3,1990.39,,Cash,2026-07-19
+1414,2026-07-25,  Ritu Reddy ,9556034960,Chennai, South ,Bedsheet Set, HOME ESSENTIALS,10,1806.12,15,CARD,2026-08-02
+1416,2026-09-02,Vikram Nair,,Jaipur,north,Smartwatch,electronics,2,7481.43,0,card,2026-09-07
+1424,2026-09-14,Arjun Pillai,6034075122,Mumbai,west,Basmati Rice 5kg,grocery,2,606.12,,UPI,2026-09-17
+1426,2026-09-05,ANJALI SHARMA,6211740554,Guwahati,East,Cold Pressed Oil 1L,Grocery,5,,10,Cash,
+1427,2026-09-14,Neha Singh,6103617335,Lucknow,NORTH ,Water Purifier,home essentials,5,8810.14,5,Card,2026-09-15
+1429,2026-07-05,MANOJ NAIR,7607354212,Pune, West,Assorted Dry Fruits 1kg,grocery,3,1215.7,0,UPI,2026-07-11
+1431,2026-08-03,Swati Mishra,9355696327,Bhubaneswar,EAST,Smartwatch,electronics,3,7192.8,20,Card,2026-08-06
+1432,2026-07-14,Manoj Mishra,7210229858,Kochi,south,Electric Trimmer,PERSONAL CARE,3,1443.23,5,cash,2026-07-18
+1433,2026-07-12,anjali verma,9708129770,Guwahati,east,Non-stick Cookware Set,Home Essentials,2,2727.07,0,Cash,2026-07-17
+1436,2026-07-17,lakshmi kumar,6637171124,Bengaluru,South,Organic Tea 500g,Grocery,8,,5,CARD,2026-07-20
+1439,2026-08-17,Arjun Yadav,7297779765,Pune, West,Electric Trimmer,Personal Care,1,1384.59,0,Net Banking,2026-08-20
+1440,2026-09-25,Karan Pillai,6797855756,Bengaluru, South ,Water Purifier,home essentials,3,8727.39,15,net banking,2026-09-28
+1441,2026-08-23,nisha rao,9694305154,Bhubaneswar,East ,Vacuum Cleaner,home essentials,2,6152.43,5,card,2026-08-31
+1443,2026-08-18,DEEPAK YADAV,7967430342,Guwahati,East,Cold Pressed Oil 1L,GROCERY ,5,462.04,20,Cash,2026-08-20
+1444,2026-09-27,Farah Gupta,7555651747,Kochi,south,Basmati Rice 5kg,grocery,3,615.47,0,Card,
+1446,2026-07-25,Imran Patel,6651135288,Chandigarh, North,Wireless Earbuds,electronics,3,,12,Card,2026-07-27
+1447,2026-08-01,divya mehta,8653071830,Chennai, South ,Bluetooth Speaker, Electronics,1,,5,UPI,2026-08-11
+1448,2026-08-17,Ravi Das,8032708736,Chandigarh, North,LED Smart TV 43in,electronics,2,24460.92,5,UPI,2026-08-24
+1452,2026-07-28,Swati Bose,9918895755,Hyderabad, South ,Organic Tea 500g,GROCERY ,5,412.65,15,CASH,2026-08-07
+1459,2026-09-08,Amit Patel,8702119749,Patna,East ,Electric Trimmer,personal care,2,1461.6,0,Net Banking,2026-09-13
+1460,2026-07-28,AARAV SHARMA,8169716242,Hyderabad,South,Cold Pressed Oil 1L,grocery,6,493.61,0,Net Banking,2026-08-01
+1461,2026-07-03,  Anjali Chopra ,6598281953,Bengaluru,south,Electric Trimmer,Personal Care,3,1503.42,10,UPI,2026-07-07
+1463,2026-07-28,DIVYA VERMA,"",Chennai,south,Assorted Dry Fruits 1kg,grocery,6,1163.66,0,card,2026-08-03
+1464,2026-08-22,Ritu Reddy,7546114711,Lucknow, North,Bedsheet Set,Home Essentials,6,2018.37,12,UPI,2026-08-31
+1465,2026-08-21,Anjali Kumar,8268188120,Kolkata,EAST,Wireless Earbuds,Electronics,1,4337.37,,Net Banking,2026-08-22
+1467,2026-09-17,Sandeep Yadav,7062819198,Delhi, North,Water Purifier, HOME ESSENTIALS,10,8775.75,10,Net Banking,2026-09-22
+1468,2026-07-03,Rohit Khan,8572234888,Pune,west,Bedsheet Set,Home Essentials,12,1763.5,12,card,2026-07-09
+1469,2026-08-31,  Tanvi Nair ,7380053051,Pune, West,Cold Pressed Oil 1L,GROCERY ,5,516.2,0,Cash,2026-09-04
+1470,2026-09-27,SHREYA IYER,7376001212,Mumbai,west,Bedsheet Set, HOME ESSENTIALS,10,,15,UPI,2026-09-30
+1471,2026-09-02,Gurpreet Banerjee,8608689190,Hyderabad,SOUTH,Wireless Earbuds,Electronics,2,3898.84,0,Net Banking,2026-09-09
+1473,2026-07-05,Deepak Banerjee,8635110203,Mumbai,west,Water Purifier,home essentials,3,,,Card,2026-07-06
+1474,2026-08-04,Vikram Singh,9485542608,Chennai,SOUTH,Smartwatch, Electronics,3,6915.39,20,net banking,2026-08-07
+1480,2026-09-16,Swati Rao,8255853794,Lucknow,NORTH ,Basmati Rice 5kg,Grocery,1,663.64,0,UPI,
+1481,2026-07-31,tanvi yadav,8535483447,Chennai,SOUTH,Smartwatch,electronics,1,6808.54,0,Cash,2026-08-03
+1482,2026-07-08,Suresh Khan,9748364032,Chennai,South,LED Smart TV 43in,ELECTRONICS ,1,26509.45,5,upi,2026-07-10
+1484,2026-09-25,amit singh,,Pune,west,Basmati Rice 5kg,GROCERY ,2,600.87,5,Card,2026-09-29
+1487,2026-09-10,Vikram Khan,9265035108,Bhubaneswar,East ,Air Fryer,ELECTRONICS ,3,5760.22,0,Net Banking,2026-09-15
+1491,2026-08-29,Vikram Iyer,9792141534,Bhubaneswar,East,Water Purifier,Home Essentials,2,9518.93,20,Cash,2026-09-05
+1494,2026-08-11,kavita mishra,7231245287,Hyderabad,South,Organic Tea 500g,GROCERY ,2,370.6,,net banking,2026-08-13
+1496,2026-07-15,Divya Verma,9274504855,Patna,EAST,Vacuum Cleaner,Home Essentials,1,5727.41,,cash,2026-07-25
+1497,2026-09-25,Tanvi Iyer,9553185991,Jaipur,North,LED Smart TV 43in, Electronics,1,25114.12,0,Net Banking,2026-09-29
+1498,2026-08-22,  Ravi Rao ,9374561110,Lucknow,north,Bedsheet Set, HOME ESSENTIALS,2,1904.84,0,Card,2026-08-24
+1499,2026-08-22,pooja mishra,9390578841,Bhubaneswar,east,Bedsheet Set,home essentials,5,1837.65,5,UPI,2026-08-27
+1500,2026-09-23,Sanjay Reddy,7517127308,Kolkata,EAST,Vacuum Cleaner, HOME ESSENTIALS,8,6101.7,,UPI,2026-09-28
+1502,2026-07-20,Pooja Kumar,"",Chennai,SOUTH,Basmati Rice 5kg,GROCERY ,5,619.34,10,Cash,2026-07-26
+1503,2026-07-04,Tanvi Mishra,8597475407,Mumbai, West,Hair Dryer,personal care,5,1614.39,0,card,2026-07-11
+1504,2026-08-27,Vikram Banerjee,7357193795,Guwahati,east,Bluetooth Speaker, Electronics,2,3068.1,0,Net Banking,2026-08-31
+1507,2026-08-16,Arjun Sharma,9602318721,Mumbai,west,Hair Dryer,PERSONAL CARE,2,1630.47,0,Net Banking,2026-08-25
+1508,2026-07-23,Kavita Nair,7015465055,Hyderabad,south,Assorted Dry Fruits 1kg,GROCERY ,2,1100.18,0,cash,2026-08-02
+1510,2026-09-14,lakshmi banerjee,7207641738,Hyderabad, South ,Skincare Gift Pack,personal care,1,2323.63,0,Card,2026-09-15
+1511,2026-07-04,Priya Bose,9041517801,Bhubaneswar,east,Skincare Gift Pack,PERSONAL CARE,2,2349.21,20,CARD,2026-07-09
+1512,2026-08-29,LAKSHMI PATEL,7890958400,Guwahati,EAST,Organic Tea 500g,GROCERY ,1,406.51,20,Net Banking,2026-09-02
+1513,2026-09-14,  Farah Verma ,7360139253,Delhi, North,Smartwatch, Electronics,1,7808.98,5,Cash,2026-09-19
+1514,2026-07-29,Anjali Nair,9016967644,Patna,East ,Basmati Rice 5kg,GROCERY ,3,666.74,0,Net Banking,2026-08-07
+1515,2026-08-15,Sandeep Das,7280886423,Hyderabad,south,Air Fryer,Electronics,4,5177.8,12,upi,2026-08-19
+1519,2026-08-11,  Sanjay Gupta ,8205114829,Mumbai,west,Organic Tea 500g,GROCERY ,1,363.56,0,Cash,2026-08-18
+1520,2026-07-16,Rahul Sharma,7096838640,Delhi,North,Organic Tea 500g,Grocery,1,363.19,0,Cash,2026-07-22
+1525,2026-09-22,Arjun Verma,,Patna,EAST,Skincare Gift Pack,Personal Care,2,2417.71,20,Cash,2026-09-24
+1526,2026-07-14,Imran Joshi,8161994569,Pune, West,Hair Dryer,personal care,4,1796.98,10,CASH,2026-07-21
+1527,2026-09-24,shreya nair,7317820540,Ahmedabad,WEST ,Smartwatch,ELECTRONICS ,3,6824.33,,Cash,2026-09-27
+1529,2026-09-06,Imran Pillai,8773872076,Chandigarh,north,Bedsheet Set,Home Essentials,6,1875.23,0,UPI,2026-09-14
+1531,2026-07-13,Sneha Joshi,6114594609,Bengaluru,SOUTH,Smartwatch,ELECTRONICS ,1,7159.32,,Net Banking,2026-07-20
+1532,2026-08-04,Gurpreet Mehta,9124157438,Bengaluru,South,Water Purifier,Home Essentials,1,8216.86,0,UPI,2026-08-11
+1533,2026-08-25,Imran Banerjee,8331570335,Delhi, North,LED Smart TV 43in,Electronics,,26005.3,0,Card,2026-09-01
+1535,2026-07-28,  Aarav Chopra ,6256758514,Hyderabad,South,Assorted Dry Fruits 1kg,GROCERY ,12,1162.05,5,cash,2026-08-02
+1536,2026-08-28,manoj pillai,,Bengaluru,SOUTH,Bedsheet Set, HOME ESSENTIALS,6,1952.77,12,Cash,2026-08-30
+1537,2026-08-08,Swati Joshi,6854580716,Ahmedabad,West,Bluetooth Speaker,Electronics,1,3237.62,12,Card,2026-08-10
+1538,2026-08-13,LAKSHMI YADAV,9710996444,Ahmedabad,west,Cold Pressed Oil 1L,Grocery,3,459.13,,Net Banking,2026-08-16
+1539,2026-07-04,NEHA YADAV,8631212779,Mumbai,WEST ,Assorted Dry Fruits 1kg,grocery,3,1113.66,5,Card,2026-07-08
+1540,2026-07-09,Karan Yadav,"",Chandigarh,North,Electric Trimmer,personal care,8,1393.93,20,CASH,2026-07-14
+1545,2026-08-25,Karan Joshi,7683754741,Kolkata,east,Assorted Dry Fruits 1kg,grocery,1,1220.32,20,Cash,2026-08-29
+1546,2026-07-18,Deepak Mehta,6751856948,Delhi,NORTH ,Non-stick Cookware Set,home essentials,4,2957.25,10,Net Banking,2026-07-28
+1547,2026-07-13,imran gupta,9316616586,Mumbai,West,LED Smart TV 43in,electronics,1,26339.19,20,Net Banking ,2026-07-17
+1549,2026-07-27,Lakshmi Mehta,6518602981,Lucknow,NORTH ,Electric Trimmer,Personal Care,2,1444.75,0,cash,2026-07-30
+1550,2026-07-02,Shreya Singh,6068630134,Chennai, South ,LED Smart TV 43in,Electronics,4,26120.67,12,Card,2026-07-05
+1551,2026-09-25,TANVI BOSE,6179677204,Patna,EAST,Smartwatch,Electronics,2,7910.06,20,UPI,2026-09-28
+1553,2026-09-11,sandeep singh,9335915269,Delhi, North,Skincare Gift Pack,PERSONAL CARE,2,2456.47,0,UPI,2026-09-14
+1555,2026-09-01,Rahul Nair,7584692064,Mumbai,west,Air Fryer,ELECTRONICS ,4,5692.27,12,Net Banking,2026-09-03
+1558,2026-08-30,TANVI PILLAI,8572854766,Bhubaneswar,east,Non-stick Cookware Set, HOME ESSENTIALS,2,2686.62,12,Net Banking,2026-09-06
+1559,2026-08-10,VIKRAM GUPTA,9318476842,Mumbai,West,Air Fryer, Electronics,2,5521.41,15,Cash,2026-08-13
+1561,2026-08-13,Arjun Sharma,8951838012,Delhi,north,Cold Pressed Oil 1L,Grocery,5,490.47,0,Cash,2026-08-22
+1562,2026-09-11,suresh nair,8497753054,Mumbai,west,Water Purifier,home essentials,8,8268.41,12,card,2026-09-13
+1564,2026-09-24,LAKSHMI KHAN,8835944952,Guwahati,east,Cold Pressed Oil 1L,Grocery,8,508.64,5,Net Banking,2026-09-27
+1565,2026-09-13,Gurpreet Verma,8979804339,Pune,west,Bluetooth Speaker,electronics,2,3430.08,0,Net Banking,2026-09-19
+1567,2026-09-06,  Kavita Rao ,7908593468,Chandigarh,north,Water Purifier, HOME ESSENTIALS,1,8999.79,0,Card,2026-09-07
+1570,2026-07-09,Divya Iyer,9494157718,Pune, West,Cold Pressed Oil 1L,grocery,2,487.64,10,Card,2026-07-15
+1571,2026-07-28,Meera Gupta,"",Lucknow,north,Organic Tea 500g,grocery,3,402.82,0,cash,2026-07-30
+1575,2026-09-16,Rohit Reddy,6375268057,Patna,East ,Basmati Rice 5kg,grocery,6,616.42,12,net banking,2026-09-22
+1576,2026-07-04,Rahul Gupta,,Guwahati,EAST,Non-stick Cookware Set,home essentials,3,3020.3,10,card,2026-07-10
+1579,2026-08-21,SANJAY GUPTA,9378776040,Kolkata,East ,Smartwatch, Electronics,1,7251.94,20,Cash,2026-08-23
+1581,2026-08-09,Sneha Yadav,6139112876,Mumbai,west,Bedsheet Set,Home Essentials,2,1876.91,0,NET BANKING,2026-08-17
+1582,2026-08-14,Suresh Das,9763121111,Mumbai, West,Bluetooth Speaker,Electronics,1,3384.54,12,Card,2026-08-17
+1583,2026-08-02,Nisha Singh,6853470424,Hyderabad, South ,Air Fryer,Electronics,3,5323.19,20,Net Banking,2026-08-09
+1585,2026-08-08,Lakshmi Patel,8677427222,Chennai,South,Basmati Rice 5kg,GROCERY ,5,649.82,15,Card ,2026-08-09
+1586,2026-09-25,RAHUL DAS,8423754061,Bhubaneswar,EAST,Basmati Rice 5kg,GROCERY ,5,633.24,,net banking,2026-09-28
+1587,2026-08-12,Aarav Bose,8178836550,Lucknow, North,Bluetooth Speaker, Electronics,4,3081.17,12,Net Banking,2026-08-13
+1588,2026-07-22,Divya Pillai,7509142657,Kochi,south,Air Fryer,Electronics,1,5927.32,20,Net Banking,2026-07-29
+1589,2026-09-02,  Aarav Joshi ,"",Patna,east,Assorted Dry Fruits 1kg,grocery,2,1100.01,0,Card,
+1590,2026-07-15,Rohit Kumar,6837819596,Guwahati,EAST,Basmati Rice 5kg,grocery,1,666.81,0,UPI,
+1591,2026-07-29,gurpreet khan,8933545562,Kochi,south,Water Purifier,home essentials,3,8354.08,20,UPI,2026-08-07
+1592,2026-07-15,FARAH SINGH,,Delhi,north,Organic Tea 500g,Grocery,1,384.23,15,Card,
+1593,2026-07-03,  Neha Das ,9076833127,Ahmedabad, West,Hair Dryer,PERSONAL CARE,1,1681.93,10,cash,2026-07-06
+1595,2026-08-21,Shreya Iyer,8664122028,Bhubaneswar,East ,Basmati Rice 5kg,GROCERY ,10,,12,Cash,2026-08-23
+1596,2026-08-05,Tanvi Chopra,7675367128,Patna,East,Organic Tea 500g,GROCERY ,4,399.8,5,Card ,
+1597,2026-07-23,Farah Das,9867036427,Bengaluru,SOUTH,Skincare Gift Pack,Personal Care,,2169.85,0,UPI,2026-07-31
