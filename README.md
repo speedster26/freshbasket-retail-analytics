@@ -4,14 +4,13 @@
 
 FreshBasket is a retail chain selling groceries, home essentials, personal care and electronics in 15 Indian cities. Its order data arrives from several store systems with inconsistent spellings and missing values. This project builds a normalised PostgreSQL database for the Q3 2026 orders (July to September), cleans and loads the data, and answers questions from the Head of Operations and the Marketing Head with SQL.
 
-## Group members
+## Author
 
-| Name | Roll number |
-|---|---|
-| `<Member 1>` | `<Roll no.>` |
-| `<Member 2>` | `<Roll no.>` |
-| `<Member 3>` | `<Roll no.>` |
-| `<Member 4>` | `<Roll no.>` |
+| Name | Roll number | Programme |
+|---|---|---|
+| Harshit Verma | 25SOM2039000226 | MBA in Management Technology, 2025-2027 |
+
+Individual project, submitted to Dr. Lalit K Jindal.
 
 ## Repository contents
 
