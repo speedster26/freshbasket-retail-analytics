@@ -25,7 +25,8 @@ Individual project, submitted to Dr. Lalit K Jindal.
 | `sql/06_transactions_integrity.sql` | Audit trigger, stored procedure, transactions, SAVEPOINT and integrity tests |
 | `results/query_output.txt` | Output of every query, for comparison |
 | `report/` | Project report (PDF and editable Word) and chart images |
-| `presentation/` | Presentation deck with speaker notes |
+| `presentation/` | Presentation deck (14 slides, PPTX and PDF) with speaker notes; `screenshots/` holds the pgAdmin captures used in it |
+| `demo-frontend/` | Live dashboard: a small Node.js server runs the project's SQL on PostgreSQL and serves one web page (see its README) |
 
 ## How to run (pgAdmin 4, PostgreSQL 15 or later)
 
@@ -33,6 +34,7 @@ Individual project, submitted to Dr. Lalit K Jindal.
 2. Open the Query Tool on any database and run the scripts in order, `01` to `06`.
 3. If `COPY` in script 02 gives a permission error, right-click `fb > Tables > stg_sales > Import/Export Data`, choose the CSV, set Format `csv` and Header ON, then continue from script 03.
 4. In script 06, run each numbered block on its own. Blocks marked **EXPECTED ERROR** are meant to fail: they show the database rejecting bad data.
+5. Optional dashboard: run the scripts into a database named `freshbasket`, then `node demo-frontend/server.js` and open http://localhost:3000.
 
 ## Key findings (Q3 2026)
 

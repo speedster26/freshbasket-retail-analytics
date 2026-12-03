@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FreshBasket Retail Analytics: Live Dashboard</title>
+<style>
+  :root { --forest:#17402F; --green:#2E8B57; --orange:#F28C28; --ink:#1F2A24; --muted:#5E6B63;
+          --mint:#EEF4EF; --line:#DDE3DE; --good:#0CA30C; --warn:#E0A000; --crit:#D03B3B; --pend:#898781; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Calibri, "Segoe UI", Arial, sans-serif; color:var(--ink); background:#F7FAF8; }
+  header { background:var(--forest); color:#fff; padding:20px 32px; display:flex; flex-wrap:wrap; gap:16px; align-items:center; justify-content:space-between; }
+  header h1 { margin:0; font-family:Cambria, Georgia, serif; font-size:26px; }
+  header p { margin:4px 0 0; color:#CFE3D6; font-size:15px; }
+  .zones { display:flex; gap:6px; flex-wrap:wrap; }
+  .zones button { border:1px solid #CFE3D6; background:transparent; color:#fff; padding:8px 14px; border-radius:20px; font-size:15px; cursor:pointer; }
+  .zones button[aria-pressed="true"] { background:#fff; color:var(--forest); font-weight:bold; }
+  .zones button:focus-visible, button:focus-visible, input:focus-visible { outline:3px solid var(--orange); outline-offset:2px; }
+  main { max-width:1280px; margin:0 auto; padding:24px 32px 40px; }
+  .status { color:var(--muted); font-size:14px; margin:0 0 16px; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit, minmax(190px, 1fr)); gap:16px; margin-bottom:20px; }
+  .kpi { background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px 18px; }
+  .kpi b { display:block; font-family:Cambria, Georgia, serif; font-size:30px; color:var(--green); }
+  .kpi span { color:var(--muted); font-size:14px; }
+  .kpi.alert b { color:var(--orange); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(520px, 1fr)); gap:20px; }
+  .panel { background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px 20px; }
+  .panel h2 { margin:0 0 4px; font-size:19px; color:var(--forest); }
+  .panel .sub { margin:0 0 14px; color:var(--muted); font-size:14px; }
+  .bar-row { display:grid; grid-template-columns:130px 1fr 92px; gap:10px; align-items:center; margin:8px 0; font-size:15px; }
+  .bar { height:22px; background:var(--mint); border-radius:4px; overflow:hidden; }
+  .bar i { display:block; height:100%; background:var(--green); transition:width .4s; }
+  .num { text-align:right; font-variant-numeric:tabular-nums; }
+  .stack { display:flex; height:24px; border-radius:4px; overflow:hidden; }
+  .stack i { display:block; height:100%; color:#fff; font-size:12px; font-style:normal; text-align:center; line-height:24px; }
+  .legend { display:flex; gap:14px; flex-wrap:wrap; font-size:13px; color:var(--muted); margin-bottom:6px; }
+  .legend i { display:inline-block; width:11px; height:11px; border-radius:2px; margin-right:5px; vertical-align:-1px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th { text-align:left; color:var(--muted); font-weight:600; border-bottom:2px solid var(--line); padding:7px 6px; }
+  td { border-bottom:1px solid var(--line); padding:7px 6px; }
+  .tag { padding:2px 8px; border-radius:10px; font-size:12px; color:#fff; white-space:nowrap; }
+  details { margin-top:14px; }
+  summary { cursor:pointer; color:var(--green); font-size:14px; font-weight:600; }
+  pre { background:#1F2A24; color:#E6F0E9; padding:12px; border-radius:8px; overflow:auto; font-size:13px; line-height:1.45; }
+  .wide { grid-column:1 / -1; }
+  .test { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin:6px 0 10px; }
+  .test label { font-size:15px; }
+  .test input { padding:8px 10px; font-size:15px; border:1px solid var(--line); border-radius:6px; width:170px; }
+  .test button { padding:8px 14px; font-size:15px; border:0; border-radius:6px; background:var(--green); color:#fff; cursor:pointer; }
+  .result { padding:10px 12px; border-radius:8px; font-size:14px; display:none; }
+  .result.ok { display:block; background:#E5F5E5; color:#0B5A0B; }
+  .result.bad { display:block; background:#FBE7E7; color:#8E1F1F; }
+  footer { text-align:center; color:var(--muted); font-size:13px; padding:10px 0 28px; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>FreshBasket Retail Analytics</h1>
+    <p>Live dashboard on the PostgreSQL database <b>freshbasket</b> (schema fb), Q3 2026</p>
+  </div>
+  <div class="zones" role="group" aria-label="Filter by zone" id="zones"></div>
+</header>
+
+<main>
+  <p class="status" id="status" aria-live="polite">Loading from PostgreSQL...</p>
+
+  <section class="kpis" id="kpis" aria-label="Key figures"></section>
+
+  <section class="grid">
+    <article class="panel">
+      <h2>Net revenue by category</h2>
+      <p class="sub">Which product groups earn the money</p>
+      <div id="category"></div>
+      <details><summary>Show SQL</summary><pre id="sql-category"></pre></details>
+    </article>
+
+    <article class="panel">
+      <h2>Monthly net revenue</h2>
+      <p class="sub">July to September 2026</p>
+      <div id="monthly"></div>
+      <details><summary>Show SQL</summary><pre id="sql-monthly"></pre></details>
+    </article>
+
+    <article class="panel wide">
+      <h2>Delivery performance by zone</h2>
+      <p class="sub">Share of orders by delivery status: on time is 3 days or less</p>
+      <div class="legend">
+        <span><i style="background:var(--good)"></i>On time</span><span><i style="background:var(--warn)"></i>Delayed (4-6 days)</span>
+        <span><i style="background:var(--crit)"></i>Severely delayed (7+ days)</span><span><i style="background:var(--pend)"></i>Pending</span>
+      </div>
+      <div id="delivery"></div>
+      <details><summary>Show SQL</summary><pre id="sql-delivery"></pre></details>
+    </article>
+
+    <article class="panel wide">
+      <h2>Priority follow-up list</h2>
+      <p class="sub">Orders worth ₹10,000 or more that are pending or severely delayed; phone numbers masked for privacy</p>
+      <div style="overflow:auto"><table id="followup"></table></div>
+      <details><summary>Show SQL</summary><pre id="sql-followup"></pre></details>
+    </article>
+
+    <article class="panel">
+      <h2>Data cleaning log</h2>
+      <p class="sub">Every fix was recorded in data_quality_log before cleaning</p>
+      <table id="quality"></table>
+      <details><summary>Show SQL</summary><pre id="sql-quality"></pre></details>
+    </article>
+
+    <article class="panel">
+      <h2>Try the data rules</h2>
+      <p class="sub">Insert a customer phone number. PostgreSQL's CHECK rule allows only a 10-digit mobile number starting with 6-9. The insert runs inside a transaction that is always rolled back, so nothing is saved.</p>
+      <form class="test" id="phone-form">
+        <label for="phone">Phone</label>
+        <input id="phone" inputmode="numeric" value="12345" autocomplete="off">
+        <button type="submit">Run insert</button>
+      </form>
+      <div class="result" id="phone-result" role="status"></div>
+      <details><summary>Show SQL</summary><pre id="sql-phone">BEGIN;
+INSERT INTO fb.customers (customer_name, phone) VALUES ('Demo User', '...');
+ROLLBACK;</pre></details>
+    </article>
+  </section>
+</main>
+<footer>Harshit Verma | 25SOM2039000226 | SQL and Data Management, IILM University | Data: PostgreSQL 17, queried live through psql</footer>
+
+<script>
+const ZONES = ["All", "North", "South", "East", "West"];
+const STATUS = [["on_time", "var(--good)"], ["delayed", "var(--warn)"], ["severely_delayed", "var(--crit)"], ["pending", "var(--pend)"]];
+const lakh = (v) => "₹" + (Number(v) / 1e5).toFixed(2) + " L";
+const inr = (v) => "₹" + Math.round(Number(v)).toLocaleString("en-IN");
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const $ = (id) => document.getElementById(id);
+
+function bars(rows, label, value, fmt) {
+  const max = Math.max(...rows.map((r) => Number(r[value])), 1);
+  return rows.map((r) => `<div class="bar-row"><span>${esc(r[label])}</span>
+    <div class="bar" role="img" aria-label="${esc(r[label])}: ${fmt(r[value])}"><i style="width:${100 * r[value] / max}%"></i></div>
+    <span class="num">${fmt(r[value])}</span></div>`).join("");
+}
+
+function render({ zone, data, sql }) {
+  const k = data.kpi[0];
+  $("kpis").innerHTML = [
+    [lakh(k.net_revenue), "net revenue"], [k.orders, "orders"], [inr(k.avg_order_value), "average order value"],
+    [k.on_time_pct + "%", "delivered on time", k.on_time_pct < 40], [k.pending_orders + " (" + lakh(k.pending_value) + ")", "pending orders", true],
+  ].map(([b, s, alert]) => `<div class="kpi${alert ? " alert" : ""}"><b>${b}</b><span>${s}</span></div>`).join("");
+
+  $("category").innerHTML = bars(data.category, "category", "net_revenue", lakh);
+  $("monthly").innerHTML = bars(data.monthly, "month", "net_revenue", lakh);
+  $("delivery").innerHTML = data.delivery.map((r) => `<div class="bar-row"><span>${esc(r.zone)} (${r.total})</span>
+    <div class="stack" role="img" aria-label="${esc(r.zone)}: ${STATUS.map(([s]) => Math.round(100 * r[s] / r.total) + "% " + s.replace("_", " ")).join(", ")}">
+    ${STATUS.map(([s, c]) => { const p = 100 * r[s] / r.total; return `<i style="width:${p}%;background:${c}">${p >= 8 ? Math.round(p) + "%" : ""}</i>`; }).join("")}</div>
+    <span class="num">${Math.round(100 * r.on_time / r.total)}% on time</span></div>`).join("");
+
+  const tag = (s) => `<span class="tag" style="background:${s === "Pending" ? "var(--pend)" : "var(--crit)"}">${esc(s)}</span>`;
+  $("followup").innerHTML = "<tr><th>Order</th><th>Customer</th><th>City</th><th>Zone</th><th>Phone</th><th class='num'>Net value</th><th>Status</th></tr>" +
+    (data.followup.map((r) => `<tr><td>${r.order_id}</td><td>${esc(r.customer)}</td><td>${esc(r.city)}</td><td>${esc(r.zone)}</td>
+      <td>${esc(r.masked_phone)}</td><td class="num">${inr(r.net_value)}</td><td>${tag(r.delivery_status)}</td></tr>`).join("")
+     || "<tr><td colspan='7'>No orders need follow-up in this zone.</td></tr>");
+
+  const total = data.quality.reduce((a, r) => a + r.rows_fixed, 0);
+  $("quality").innerHTML = "<tr><th>Column</th><th>Action taken</th><th class='num'>Rows</th></tr>" +
+    data.quality.map((r) => `<tr><td>${esc(r.column_name)}</td><td>${esc(r.action_taken)}</td><td class="num">${r.rows_fixed}</td></tr>`).join("") +
+    `<tr><td colspan="2"><b>Total</b></td><td class="num"><b>${total}</b></td></tr>`;
+
+  for (const key of Object.keys(sql)) if ($("sql-" + key)) $("sql-" + key).textContent = sql[key].trim() + ";";
+  $("status").textContent = `Showing ${zone === "All" ? "all zones" : zone + " zone"}. Loaded live from PostgreSQL at ${new Date().toLocaleTimeString()}.`;
+}
+
+async function load(zone) {
+  document.querySelectorAll("#zones button").forEach((b) => b.setAttribute("aria-pressed", b.textContent === zone));
+  $("status").textContent = "Running queries...";
+  try {
+    const r = await fetch("/api/dashboard?zone=" + encodeURIComponent(zone));
+    const j = await r.json();
+    if (!r.ok) throw new Error(j.error);
+    render(j);
+  } catch (e) {
+    $("status").textContent = "Could not load data: " + e.message + ". Is PostgreSQL running?";
+  }
+}
+
+$("zones").innerHTML = ZONES.map((z) => `<button type="button">${z}</button>`).join("");
+$("zones").addEventListener("click", (e) => { if (e.target.tagName === "BUTTON") load(e.target.textContent); });
+
+$("phone-form").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const out = $("phone-result");
+  const r = await fetch("/api/phone-test?phone=" + encodeURIComponent($("phone").value));
+  const j = await r.json();
+  if (!r.ok) { out.className = "result bad"; out.textContent = j.error; return; }
+  $("sql-phone").textContent = j.sql;
+  out.className = "result " + (j.accepted ? "ok" : "bad");
+  out.textContent = j.accepted ? `Accepted: ${j.phone} is a valid mobile number. The transaction was rolled back, so nothing was saved.`
+                               : `Rejected by PostgreSQL: ${j.error.replace(/^ERROR:\s*/, "")}`;
+});
+
+load("All");
+</script>
+</body>
+</html>
